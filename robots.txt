@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://csmaps-spatiotemporal.github.io/PredictToPrevent/sitemap.xml
